@@ -17,3 +17,6 @@ peerDependencyRules:
     vite: "*"
 overrides:
   vite@*: "catalog:"
+  'proxy-addr@2.0.7': 'socket-82d96e39:2.0.7'
+namedRegistries:
+  socket-82d96e39: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/f64f6588-46e5-4688-bc63-82d58dd8f230/82d96e39-a1a4-4ef1-875b-5917520e6e70/
